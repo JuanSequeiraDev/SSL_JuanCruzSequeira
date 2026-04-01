@@ -1,0 +1,1 @@
+# Tp0, utilizaremos C para crear un codigo y este codigo sera subido a nuestro github 
